@@ -1,0 +1,110 @@
+[
+  {
+    "id": "amethyst",
+    "name": "Amethyst Crystal Prayer Beads",
+    "category": "Meditation",
+    "price": 1750,
+    "currency": "LKR",
+    "size": "8mm",
+    "sizePrices": {
+      "8mm": 1750,
+      "10mm": 2750
+    },
+    "material": "Natural Amethyst Crystal",
+    "beadCount": 108,
+    "description": "Calmness, intuition & deep meditation",
+    "image": "src/assets/images/amethyst.jpg",
+    "swatch": "#6E6D8C",
+    "inStock": true
+  },
+  {
+    "id": "clear-quartz",
+    "name": "Clear Quartz Prayer Beads",
+    "category": "Temple Offering",
+    "price": 1750,
+    "currency": "LKR",
+    "size": "8mm",
+    "sizePrices": {
+      "8mm": 1750,
+      "10mm": 2750
+    },
+    "material": "Natural Clear Quartz Crystal",
+    "beadCount": 108,
+    "description": "Amplification, clarity & temple offerings",
+    "image": "src/assets/images/clear-quartz.jpg",
+    "swatch": "#DCE2E4",
+    "inStock": true
+  },
+  {
+    "id": "rose-quartz",
+    "name": "Rose Quartz Prayer Beads",
+    "category": "Compassion",
+    "price": 1750,
+    "currency": "LKR",
+    "size": "8mm",
+    "sizePrices": {
+      "8mm": 1750,
+      "10mm": 2750
+    },
+    "material": "Natural Rose Quartz Crystal",
+    "beadCount": 108,
+    "description": "Compassion, harmony & emotional balance",
+    "image": "src/assets/images/rose-quartz.jpg",
+    "swatch": "#A8242F",
+    "inStock": true
+  },
+  {
+    "id": "tigers-eye",
+    "name": "Tiger’s Eye Prayer Beads",
+    "category": "Focus",
+    "price": 1750,
+    "currency": "LKR",
+    "size": "8mm",
+    "sizePrices": {
+      "8mm": 1750,
+      "10mm": 2750
+    },
+    "material": "Natural Tiger’s Eye Stone",
+    "beadCount": 108,
+    "description": "Grounding, focus & protective energy",
+    "image": "src/assets/images/tigers-eye.jpg",
+    "swatch": "#3D6A45",
+    "inStock": true
+  },
+  {
+    "id": "citrine",
+    "name": "Citrine Crystal Prayer Beads",
+    "category": "Positivity",
+    "price": 1750,
+    "currency": "LKR",
+    "size": "8mm",
+    "sizePrices": {
+      "8mm": 1750,
+      "10mm": 2750
+    },
+    "material": "Natural Citrine Crystal",
+    "beadCount": 108,
+    "description": "Abundance, positivity & mental clarity",
+    "image": "src/assets/images/citrine.jpg",
+    "swatch": "#C68A2C",
+    "inStock": true
+  },
+  {
+    "id": "black-obsidian",
+    "name": "Black Obsidian Prayer Beads",
+    "category": "Protection",
+    "price": 1750,
+    "currency": "LKR",
+    "size": "8mm",
+    "sizePrices": {
+      "8mm": 1750,
+      "10mm": 2750
+    },
+    "material": "Natural Black Obsidian",
+    "beadCount": 108,
+    "description": "Shielding, grounding & releasing negativity",
+    "image": "src/assets/images/black-obsidian.jpg",
+    "swatch": "#3B6C82",
+    "inStock": true
+  }
+]

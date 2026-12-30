@@ -1,0 +1,61 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gem-table" x1="16" y1="14" x2="32" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF5" />
+      <stop offset="48%" stop-color="#F7E3AC" />
+      <stop offset="100%" stop-color="#D4A64E" />
+    </linearGradient>
+  </defs>
+
+  <!-- Soft gold circular badge -->
+  <circle cx="32" cy="32" r="31" fill="#F4EDE0" stroke="#B89655" stroke-opacity="0.45" stroke-width="1.25" />
+
+  <!-- Faceted gold crystal (centered slightly above middle to balance the sage bead) -->
+  <g transform="translate(32 29.5) scale(1.08) translate(-24 -24)">
+    <polygon points="24.0,3.5 36.0,7.4 28.5,10.2" fill="#FCF0CC" stroke="#9C7327" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="24.0,3.5 28.5,10.2 19.5,10.2" fill="#FFF7DF" stroke="#A77E2E" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="24.0,15.6 28.5,10.2 19.5,10.2" fill="#FFF4D4" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="24.0,15.6 28.9,17.2 28.5,10.2" fill="#F5E1A9" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="36.0,7.4 43.5,17.7 35.7,15.5" fill="#F2DAA0" stroke="#9C7327" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="36.0,7.4 35.7,15.5 28.5,10.2" fill="#F5E1A9" stroke="#A77E2E" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="28.9,17.2 35.7,15.5 28.5,10.2" fill="#EED38E" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="28.9,17.2 32.0,21.4 35.7,15.5" fill="#DCBA6A" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="43.5,17.7 43.5,30.3 38.5,24.0" fill="#DFB968" stroke="#9C7327" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="43.5,17.7 38.5,24.0 35.7,15.5" fill="#DCBA6A" stroke="#A77E2E" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="32.0,21.4 38.5,24.0 35.7,15.5" fill="#D1A64E" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="32.0,21.4 32.0,26.6 38.5,24.0" fill="#BE913B" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="43.5,30.3 36.0,40.6 35.7,32.5" fill="#C6983F" stroke="#9C7327" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="43.5,30.3 35.7,32.5 38.5,24.0" fill="#BE913B" stroke="#A77E2E" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="32.0,26.6 35.7,32.5 38.5,24.0" fill="#B38632" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="32.0,26.6 28.9,30.8 35.7,32.5" fill="#A47728" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="36.0,40.6 24.0,44.5 28.5,37.8" fill="#AA7B2A" stroke="#9C7327" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="36.0,40.6 28.5,37.8 35.7,32.5" fill="#A47728" stroke="#A77E2E" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="28.9,30.8 28.5,37.8 35.7,32.5" fill="#9E7227" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="28.9,30.8 24.0,32.4 28.5,37.8" fill="#AD802E" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="24.0,44.5 12.0,40.6 19.5,37.8" fill="#9A6E23" stroke="#9C7327" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="24.0,44.5 19.5,37.8 28.5,37.8" fill="#AD802E" stroke="#A77E2E" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="24.0,32.4 19.5,37.8 28.5,37.8" fill="#B58733" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="24.0,32.4 19.1,30.8 19.5,37.8" fill="#C79B46" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="12.0,40.6 4.5,30.3 12.3,32.5" fill="#B18330" stroke="#9C7327" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="12.0,40.6 12.3,32.5 19.5,37.8" fill="#C79B46" stroke="#A77E2E" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="19.1,30.8 12.3,32.5 19.5,37.8" fill="#D0A54D" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="19.1,30.8 16.0,26.6 12.3,32.5" fill="#E5C474" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="4.5,30.3 4.5,17.7 9.5,24.0" fill="#CFA44E" stroke="#9C7327" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="4.5,30.3 9.5,24.0 12.3,32.5" fill="#E5C474" stroke="#A77E2E" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="16.0,26.6 9.5,24.0 12.3,32.5" fill="#ECCE82" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="16.0,26.6 16.0,21.4 9.5,24.0" fill="#F9E8B5" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="4.5,17.7 12.0,7.4 12.3,15.5" fill="#E8C97B" stroke="#9C7327" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="4.5,17.7 12.3,15.5 9.5,24.0" fill="#F9E8B5" stroke="#A77E2E" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="16.0,21.4 12.3,15.5 9.5,24.0" fill="#FBEBB9" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="16.0,21.4 19.1,17.2 12.3,15.5" fill="#FFF9E6" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="12.0,7.4 24.0,3.5 19.5,10.2" fill="#FAF0CE" stroke="#9C7327" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="12.0,7.4 19.5,10.2 12.3,15.5" fill="#FFF9E6" stroke="#A77E2E" stroke-width="0.45" stroke-linejoin="round" />
+    <polygon points="19.1,17.2 19.5,10.2 12.3,15.5" fill="#FFF8E0" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="19.1,17.2 24.0,15.6 19.5,10.2" fill="#FFF7DF" stroke="#B28836" stroke-width="0.4" stroke-linejoin="round" />
+    <polygon points="24.0,15.6 28.9,17.2 32.0,21.4 32.0,26.6 28.9,30.8 24.0,32.4 19.1,30.8 16.0,26.6 16.0,21.4 19.1,17.2" fill="url(#gem-table)" stroke="#9C7327" stroke-width="0.55" stroke-linejoin="round" />
+    <polygon points="24.0,3.5 36.0,7.4 43.5,17.7 43.5,30.3 36.0,40.6 24.0,44.5 12.0,40.6 4.5,30.3 4.5,17.7 12.0,7.4" fill="none" stroke="#8C6520" stroke-width="1.05" stroke-linejoin="round" />
+  </g>
+
+  <!-- Signature sage bead accent at bottom -->
+  <circle cx="32" cy="56.8" r="2.2" fill="#3D4F41" />
+</svg>
