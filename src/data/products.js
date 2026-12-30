@@ -7,7 +7,7 @@ import citrineImg from '../assets/images/citrine.jpg';
 import blackObsidianImg from '../assets/images/black-obsidian.jpg';
 
 // Replace with your real Sri Lanka WhatsApp Business number (no + sign)
-export const WHATSAPP_NUMBER = '94770000000';
+export const WHATSAPP_NUMBER = '94773685462';
 
 export const PRICES = {
   '8mm': 1750,
